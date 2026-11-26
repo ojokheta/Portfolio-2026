@@ -1,83 +1,67 @@
-![giats.me cover](/public/og.png)
+# Ojokay — Personal Portfolio
 
-# giats.me — Personal Portfolio Website
+Personal portfolio of **Ojokheta Donald**, a front-end developer and economics student based in Ibadan, Nigeria. The site showcases selected projects, skills, and a creative approach to building immersive digital experiences.
 
-This is the **original source code** for [giats.me](https://giats.me), the personal portfolio website of **Evangelos Giatsidis**.
+**Live site:** [ojokay.dev](https://ojokay.dev)
 
-I designed and built this project from scratch using modern web technologies to push the creative limits of front-end development. The site blends smooth animation, layered visuals, and technical precision to present my work in a unique and immersive way.
+## Tech Stack
 
-> 🏆 **Multi-award-winning site, featured on major design platforms**:
->
-> - 🥇 [CSS Design Awards — WOTD + 3 Special Kudos](https://www.cssdesignawards.com/sites/giats-portfolio/46067/)
-> - 🥈 [Awwwards — Honorable Mention](https://www.awwwards.com/sites/https-giats-me)
-> - 🥉 [GSAP — Site of the Day](https://gsap.com/showcase/?page=1)
+- Next.js and React
+- React Three Fiber, Three.js, and Rapier physics
+- GSAP and ScrollTrigger
+- Lenis smooth scrolling
+- Custom WebGL fluid simulation and GLSL shaders
+- SCSS modules
+- Zustand
+- Vercel Analytics
 
----
+## Local Development
 
-## ⭐ Show Some Love
+```bash
+npm install
+npm run dev
+```
 
-If you find this project useful, inspiring, or just cool, please consider giving it a star on GitHub!  
-Your support helps me keep improving and sharing my work. Thank you! 🙏
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
----
+### Available Scripts
 
-## 🧠 Concept & Structure
+```bash
+npm run dev     # Start the development server
+npm run build   # Create a production build and generate the sitemap
+npm run start   # Serve the production build
+npm run lint    # Run ESLint
+```
 
-The visual foundation of giats.me is built around a **three-phase layering system**:
+## Project Structure
 
-1. **The Background Phase**  
-   A dynamic, animated 3D world rendered with React Three Fiber, serving as the visual foundation of the site.
+- `src/pages` — Routes and page-level composition
+- `src/components` — Navigation, footer, animation helpers, canvas scenes, and shared UI
+- `src/constants/projects.js` — Portfolio project content, media, links, and color themes
+- `src/store.js` — Shared application state
+- `src/hooks` — Scroll, responsive, and animation hooks
+- `src/styles` — Global styles, theme variables, typography, and layout utilities
+- `public` — Images, video, fonts, 3D models, manifests, and SEO assets
 
-2. **The Main Website Phase**  
-   This layer contains all the actual content — projects, about section, contact, etc. Structurally clean and minimal to let animations breathe.
+## Customization
 
-3. **The Fluid Animation Layer (Above All)**  
-   A real-time fluid simulation overlays the entire interface, using `mix-blend-mode` and the cursor to create an interactive, artistic brush effect. It responds to user input, adding a subtle but powerful sense of depth and responsiveness.
+- Update project entries in `src/constants/projects.js`.
+- Replace personal media in `public/giats`, `public/og.png`, and the favicon files.
+- Update contact details in `src/components/dom/CustomHead.jsx`, `src/components/dom/Footer.jsx`, `src/components/dom/navbar/Index.jsx`, and `src/components/dom/navbar/components/MenuLinks.jsx`.
+- Update social links in `src/components/dom/navbar/constants/footerLinks.js`.
 
-### 🪟 “Window” Effect
+## Contact
 
-Throughout the content layer, I created intentional **cut-out sections** or “windows” that act as **holes in the layout**, letting the background animation show through. These openings create a surreal experience where the layers visually bleed into each other, amplifying the immersive feel of the site.
+- Email: [nifemiojokheta@gmail.com](mailto:nifemiojokheta@gmail.com)
+- GitHub: [@ojokheta](https://github.com/ojokheta)
+- LinkedIn: [Donald Ojokheta](https://www.linkedin.com/in/donald-ojokheta/)
+- Instagram: [@0jokay_](https://www.instagram.com/0jokay_/)
+- X: [@NOjokheta55289](https://x.com/NOjokheta55289)
 
----
+## Attribution
 
-## ⚙️ Tech Stack
+This portfolio is personalized from the original portfolio design and development by **Evangelos Giatsidis** — [giats.me](https://giats.me). The original copyright and MIT permission notice are preserved in `LICENSE`.
 
-- **Framework:** [Next.js](https://nextjs.org/) (React)
-- **3D & Canvas:** [React Three Fiber](https://docs.pmnd.rs/react-three-fiber)
-- **Animation:** [GSAP](https://greensock.com/gsap/) with ScrollTrigger
-- **Transitions & Scroll UX:** Custom GSAP-powered page transitions and smooth scroll behavior
-- **Styling:** SCSS / CSS Modules
-- **Hosting:** [Vercel](https://vercel.com)
+## License
 
----
-
-## 📸 Assets & Privacy Notice
-
-- Personal and client-related visuals (e.g., images, logos, portraits) have been **blurred, replaced, or omitted** to respect privacy and copyright.
-- The full visual experience is available at [giats.me](https://giats.me).
-- **Do not reuse images or branding without permission.**
-
----
-
-## 📄 License & Attribution
-
-This project is licensed under the **MIT License (with attribution required)**.
-
-> If you use this code or parts of it, **credit is required**:
->
-> _"Original portfolio design and development by Evangelos Giatsidis — [giats.me](https://giats.me)"_
-
-You are welcome to learn from or build upon this project, but **do not claim it as your own or use it commercially without permission.**
-
----
-
-## 📬 Contact
-
-- 📧 Email: [vaggelisgiats@gmail.com](mailto:vaggelisgiats@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/giats](https://www.linkedin.com/in/giats/)
-- 🌐 Website: [giats.me](https://giats.me)
-- 🐦 X (Twitter): [@Giats\_](https://x.com/Giats_)
-
----
-
-Thank you for checking out my portfolio. I hope this project inspires or helps you in your own creative journey.
+MIT. See `LICENSE` for details.

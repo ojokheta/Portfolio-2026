@@ -2,18 +2,18 @@ import NextHead from 'next/head';
 import { NextSeo } from 'next-seo';
 import PropTypes from 'prop-types';
 
-const SITE_URL = 'https://giats.me';
+const SITE_URL = 'https://ojokay.dev';
 const OG_IMAGE = `${SITE_URL}/og.png`;
 
 const getSchema = () => ({
   '@context': 'http://schema.org',
   '@type': 'Person',
   name: 'Ojokheta (Ojokay) Donald',
-  jobTitle: 'Senior Frontend Developer',
+  jobTitle: 'Frontend Developer',
   url: SITE_URL,
   image: OG_IMAGE,
-  email: 'mailto:vaggelisgiats@gmail.com',
-  sameAs: ['https://www.linkedin.com/in/giats/', 'https://github.com/Giats2498', 'https://twitter.com/Giats_', 'https://www.instagram.com/giats_/'],
+  email: 'mailto:nifemiojokheta@gmail.com',
+  sameAs: ['https://github.com/ojokheta', 'https://www.linkedin.com/in/donald-ojokheta/', 'https://www.instagram.com/0jokay_/', 'https://x.com/NOjokheta55289'],
   alumniOf: [
     { '@type': 'Organization', name: 'Company 1' },
     { '@type': 'Organization', name: 'Company 2' },
@@ -35,7 +35,7 @@ function CustomHead({ title = '', description, keywords }) {
         <meta name="author" content="Ojokheta (Ojokay) Donald" />
         <meta name="referrer" content="no-referrer" />
         <meta name="format-detection" content="telephone=no" />
-        <meta name="geo.region" content="US" />
+        <meta name="geo.region" content="NG" />
 
         {/* Canonical and Title */}
         <link rel="canonical" href={SITE_URL} />

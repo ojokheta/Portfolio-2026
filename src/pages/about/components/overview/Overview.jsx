@@ -42,31 +42,31 @@ function Overview() {
       <div className={styles.desc}>
         {!isMobile ? (
           <AppearTitle key="desktop-overview">
-            <h6 className="h6">Hey there! I&apos;m a 26-year-old front-end developer from Nigeria with a </h6>
-            <h6 className="h6">passion for crafting amazing digital experiences. I studied software</h6>
-            <h6 className="h6">engineering to deepen my understanding of how to build sleek and </h6>
-            <h6 className="h6">efficient websites and apps.</h6>
+            <h6 className="h6">Hey there! I&apos;m a 20-year-old economics student and front-end</h6>
+            <h6 className="h6">developer based in Nigeria with a passion for crafting digital experiences.</h6>
+            <h6 className="h6">I bring curiosity, creativity, and a problem-solving mindset to building</h6>
+            <h6 className="h6">sleek, efficient websites and apps.</h6>
             <h6 className={clsx(styles.paddingTop, 'h6')}>When I&apos;m not busy coding, you&apos;ll often find me soaking up inspiration from</h6>
             <h6 className="h6">the world of design. Whether it&apos;s exploring new color palettes or refining</h6>
             <h6 className="h6">user interfaces, I love bringing creativity into my work.</h6>
-            <h6 className={clsx(styles.paddingTop, 'h6')}>When I&apos;m not immersed in coding, I enjoy staying active. I love swimming, </h6>
-            <h6 className="h6">rowing, and playing intense PC games to relax and recharge.</h6>
+            <h6 className={clsx(styles.paddingTop, 'h6')}>When I&apos;m not immersed in coding, I enjoy playing basketball,</h6>
+            <h6 className="h6">going fishing, and exploring new hiking trails to relax and recharge.</h6>
 
             <h6 className={clsx(styles.paddingTop, 'h6')}>I&apos;m looking forward to collaborating and creating something great!</h6>
             <h6 className={clsx(styles.paddingTop, 'h6')}>Ojokheta Donald.</h6>
           </AppearTitle>
         ) : (
           <AppearTitle key="mobile-overview">
-            <h6 className="h6">Hey there! I&apos;m a 26-year-old front-end developer from Nigeria </h6>
-            <h6 className="h6">with a passion for crafting amazing digital experiences. I studied </h6>
-            <h6 className="h6">software engineering to deepen my understanding of how to </h6>
-            <h6 className="h6">build sleek and efficient websites and apps.</h6>
+            <h6 className="h6">Hey there! I&apos;m a 20-year-old economics student and</h6>
+            <h6 className="h6">front-end developer based in Nigeria with a passion for crafting</h6>
+            <h6 className="h6">digital experiences. I bring curiosity, creativity, and a</h6>
+            <h6 className="h6">problem-solving mindset to building sleek, efficient websites and apps.</h6>
             <h6 className={clsx(styles.paddingTop, 'h6')}>When I&apos;m not busy coding, you&apos;ll often find me soaking up </h6>
             <h6 className="h6">inspiration from the world of design. Whether it&apos;s exploring new</h6>
             <h6 className="h6">color palettes or refining user interfaces, I love bringing</h6>
             <h6 className="h6">creativity into my work.</h6>
-            <h6 className={clsx(styles.paddingTop, 'h6')}>When I&apos;m not immersed in coding, I enjoy staying active. I love</h6>
-            <h6 className="h6">swimming, rowing, and playing intense PC games to relax</h6>
+            <h6 className={clsx(styles.paddingTop, 'h6')}>When I&apos;m not immersed in coding, I enjoy playing basketball,</h6>
+            <h6 className="h6">going fishing, and exploring new hiking trails to relax</h6>
             <h6 className="h6">and recharge.</h6>
             <h6 className={clsx(styles.paddingTop, 'h6')}>I&apos;m looking forward to collaborating and creating something</h6>
             <h6 className="h6">great!</h6>

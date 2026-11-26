@@ -1,5 +1,5 @@
 module.exports = {
-  siteUrl: 'https://giats.me/',
+  siteUrl: 'https://ojokay.dev/',
   generateRobotsTxt: true, // (optional)
   generateIndexSitemap: false,
 };
